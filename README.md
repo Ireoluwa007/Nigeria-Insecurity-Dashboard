@@ -100,7 +100,7 @@ Conflict Risk Scoring Model
 
 You are building a predictive conflict risk scoring model for Nigeria using ACLED event-level data. The output is a scored Excel file — one row per LGA — ready for Power BI import.
 
-# Input data
+Input data
 Full ACLED Nigeria export, all six event types (Battles, Violence against civilians, Explosions/Remote violence, Riots, Protests, Strategic developments). Required columns: event_date, year, event_type, actor1, admin1 (State), admin2 (LGA), latitude, longitude, fatalities.
 
 Spatial unit
